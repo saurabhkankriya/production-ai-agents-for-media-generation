@@ -10,6 +10,10 @@ After running it, use the measured results to answer the [official homework ques
 
 The course's seed and consistency experiments, share card, DevLab alternative and Santa cost notebook are practice material. The published homework questions ask for the 1,000-asset projection. Lesson 05's per-call API breakeven analysis is further practice.
 
+## Homework 2
+
+Run [Homework 02 — Media Agent](homework-02-jain-stories.ipynb) from top to bottom. It reuses the `homework-1-sana` Endpoint, stopping it after Q1, and skips bucket-backed Jobs when `BUCKET` is blank. The [runbook](homework-02-runbook.md) explains which questions are available without a bucket. Keep the endpoint token and Token Factory key in the private `.env` beside the course code.
+
 ## Capstone
 
 The [proposal](capstone-proposal.md) outlines an illustrated and narrated story factory. The Homework 1 images are its first illustration benchmark.
